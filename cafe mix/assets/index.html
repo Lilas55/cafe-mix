@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Cafe Mix — Good Coffee. Good Mood. Perfect Mix. Located in Damascus, Syria." />
+  <title>Cafe Mix | Coffee Shop Damascus</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,900;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Phosphor Icons -->
+  <script src="https://unpkg.com/@phosphor-icons/web@2.1.1/src/index.js" defer></script>
+
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar-wrapper" id="navbar">
+    <nav class="navbar-island" role="navigation" aria-label="Main navigation">
+      <a href="#home" class="navbar-logo" aria-label="Cafe Mix Home">
+        <span class="logo-mix">MIX</span>
+        <span class="logo-sub">CoffeeSHOP</span>
+      </a>
+      <ul class="navbar-links" role="list">
+        <li><a href="#home" class="nav-link">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#products" class="nav-link">Menu</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <a href="#contact" class="navbar-cta">Visit Us</a>
+      <button class="burger-btn" id="burgerBtn" aria-label="Toggle navigation menu" aria-expanded="false">
+        <i class="ph-bold ph-list"></i>
+      </button>
+    </nav>
+    <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+      <ul role="list">
+        <li><a href="#home" class="mobile-nav-link">Home</a></li>
+        <li><a href="#about" class="mobile-nav-link">About</a></li>
+        <li><a href="#products" class="mobile-nav-link">Menu</a></li>
+        <li><a href="#contact" class="mobile-nav-link">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- HERO -->
+    <section class="hero" id="home" aria-label="Hero">
+      <div class="hero-bg-overlay"></div>
+      <img src="assets/images/drink1.jpg" alt="Cafe Mix signature drinks" class="hero-bg-img" loading="eager" />
+      <div class="hero-content container">
+        <div class="hero-badge reveal">
+          <i class="ph-bold ph-coffee"></i>
+          <span>Damascus · Al-Shaalan · Al-Mazzah</span>
+        </div>
+        <h1 class="hero-title reveal">
+          Good Coffee.<br />
+          <span class="hero-title-accent">Good Mood.</span><br />
+          Perfect Mix.
+        </h1>
+        <p class="hero-subtitle reveal">
+          Where every sip tells a story — specialty drinks, craveable bites,
+          and the atmosphere that keeps you coming back.
+        </p>
+        <div class="hero-actions reveal">
+          <a href="#products" class="btn btn-primary">
+            <i class="ph-bold ph-fork-knife"></i>
+            Explore Our Menu
+          </a>
+          <a href="#about" class="btn btn-ghost">
+            Our Story
+            <i class="ph-bold ph-arrow-right"></i>
+          </a>
+        </div>
+      </div>
+      <div class="hero-scroll-indicator" aria-hidden="true">
+        <div class="scroll-dot"></div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about" id="about" aria-labelledby="about-title">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-text">
+            <span class="section-label reveal">
+              <i class="ph-bold ph-sparkle"></i>
+              Our Story
+            </span>
+            <h2 class="section-title reveal" id="about-title">
+              More Than a Coffee Shop —<br />
+              It's a <span class="text-accent">State of Mind</span>
+            </h2>
+            <p class="about-description reveal">
+              Cafe Mix was born from a simple belief: that great coffee, good food, and genuine warmth
+              can turn any ordinary day into something worth remembering. Nestled in the heart of
+              Damascus — with branches in Al-Shaalan and Al-Mazzah — we built a space where flavors
+              meet feelings.
+            </p>
+            <p class="about-description reveal">
+              From signature cold brews and handcrafted frappes to freshly made waffles, crepes, and
+              savory bites — every item is crafted with care and served with soul. Whether you're
+              catching up with friends or stealing a quiet moment alone, Mix is where the moment lives.
+            </p>
+            <div class="about-tagline reveal">
+              <i class="ph-bold ph-quotes"></i>
+              <blockquote>خلي مزاجك ميكس</blockquote>
+            </div>
+            <div class="about-stats reveal">
+              <div class="stat-item">
+                <span class="stat-number">2</span>
+                <span class="stat-label">Branches</span>
+              </div>
+              <div class="stat-divider" aria-hidden="true"></div>
+              <div class="stat-item">
+                <span class="stat-number">50<span class="stat-plus">+</span></span>
+                <span class="stat-label">Menu Items</span>
+              </div>
+              <div class="stat-divider" aria-hidden="true"></div>
+              <div class="stat-item">
+                <span class="stat-number">100<span class="stat-plus">%</span></span>
+                <span class="stat-label">Good Vibes</span>
+              </div>
+            </div>
+          </div>
+          <div class="about-images reveal">
+            <div class="about-img-main">
+              <img src="assets/images/drink20.jpg" alt="MIX CoffeeSHOP ambiance" loading="lazy" />
+            </div>
+            <div class="about-img-accent">
+              <img src="assets/images/drink7.jpg" alt="Signature MIX purple cups" loading="lazy" />
+              <div class="about-img-badge">
+                <i class="ph-bold ph-heart"></i>
+                <span>Made with Love</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRODUCTS -->
+    <section class="products" id="products" aria-labelledby="products-title">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-label reveal">
+            <i class="ph-bold ph-bowl-food"></i>
+            What We Serve
+          </span>
+          <h2 class="section-title reveal" id="products-title">
+            A Menu That Speaks<br />
+            <span class="text-accent">Every Mood</span>
+          </h2>
+          <p class="section-subtitle reveal">
+            From velvety cold brews to indulgent waffles — everything crafted fresh, served with care.
+          </p>
+        </div>
+
+        <!-- Filter Tabs -->
+        <div class="product-filters reveal" role="tablist" aria-label="Menu categories">
+          <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All</button>
+          <button class="filter-btn" data-filter="drinks" role="tab" aria-selected="false">Drinks</button>
+          <button class="filter-btn" data-filter="food" role="tab" aria-selected="false">Food</button>
+          <button class="filter-btn" data-filter="desserts" role="tab" aria-selected="false">Desserts</button>
+        </div>
+
+        <div class="products-grid" id="productsGrid">
+
+          <article class="product-card reveal" data-category="drinks">
+            <div class="card-image-wrap">
+              <img src="assets/images/drink1.jpg" alt="Iced Signature Coffee" loading="lazy" />
+              <div class="card-category-badge drinks-badge">
+                <i class="ph-bold ph-coffee"></i> Drinks
+              </div>
+            </div>
+            <div class="card-body">
+              <h3 class="card-title">Iced Signature Coffee</h3>
+              <p class="card-desc">Rich espresso poured over velvety cold milk — smooth, perfectly balanced, and totally iconic.</p>
+            </div>
+          </article>
+
+          <article class="product-card reveal" data-category="drinks">
+            <div class="card-image-wrap">
+              <img src="assets/images/drink3.jpg" alt="Matcha Frappe" loading="lazy" />
+              <div class="card-category-badge drinks-badge">
+                <i class="ph-bold ph-coffee"></i> Drinks
+              </div>
+            </div>
+            <div class="card-body">
+              <h3 class="card-title">Matcha Frappe</h3>
+              <p class="card-desc">Ceremonial-grade matcha blended into a thick, creamy frappe. Earthy, refreshing, and beautiful.</p>
+            </div>
+          </article>
+
+          <article class="product-card reveal" data-category="drinks">
+            <div class="card-image-wrap">
+              <img src="assets/images/drink11.jpg" alt="Mango Splash" loading="lazy" />
+              <div class="card-category-badge drinks-badge">
+                <i class="ph-bold ph-drop"></i> Drinks
+              </div>
+            </div>
+            <div class="card-body">
+              <h3 class="card-title">Mango Splash</h3>
+              <p class="card-desc">Burst of tropical mango — fresh, sweet, and vibrant. A crowd favorite all year round.</p>
+            </div>
+          </article>
+
+          <article class="product-card reveal" data-category="drinks">
+            <div class="card-image-wrap">
+              <img src="assets/images/drink12.jpg" alt="Blue Ocean Cooler" loading="lazy" />
+              <div class="card-category-badge drinks-badge">
+                <i class="ph-bold ph-drop"></i> Drinks
+              </div>
+            </div>
+            <div class="card-body">
+              <h3 class="card-title">Blue Ocean Cooler</h3>
+              <p class="card-desc">A stunning teal-blue iced drink as refreshing as it looks. Cool, light, and impossible to resist.</p>
+            </div>
+          </article>
+
+          <article class="product-card reveal" data-category="drinks">
+            <div class="card-image-wrap">
+              <img src="assets/images/drink14.jpg" alt="Strawberry Frappe" loading="lazy" />
+              <div class="card-category-badge drinks-badge">
+                <i class="ph-bold ph-coffee"></i> Drinks
+              </div>
+            </div>
+            <div class="card-body">
+              <h3 class="card-title">Strawberry Frappe</h3>
+              <p class="card-desc">Real strawberries blended into a thick, icy frappe. Sweet, bold, and full of life.</p>
+            </div>
+          </article>
+
+          <article class="product-card reveal" data-category="drinks">
+            <div class="card-image-wrap">
+              <img src="assets/images/drink13.jpg" alt="Chocolate Frappe" loading="lazy" />
+              <div class="card-category-badge drinks-badge">
+                <i class="ph-bold ph-coffee"></i> Drinks
+              </div>
+            </div>
+            <div class="card-body">
+              <h3 class="card-title">Chocolate Frappe</h3>
+              <p class="card-desc">Rich, deep chocolate frappe that hits all the right notes. Creamy, indulgent, and dangerously good.</p>
+            </div>
+          </article>
+
+          <article class="product-card reveal" data-category="drinks">
+            <div class="card-image-wrap">
+              <img src="assets/images/drink15.jpg" alt="Classic Cold Brew" loading="lazy" />
+              <div class="card-category-badge drinks-badge">
+                <i class="ph-bold ph-coffee"></i> Drinks
+              </div>
+            </div>
+            <div class="card-body">
+              <h3 class="card-title">Classic Cold Brew</h3>
+              <p class="card-desc">Slow-steeped cold brew — intensely smooth with zero bitterness. For the coffee purist.</p>
+            </div>
+          </article>
+
+          <article class="product-card reveal" data-category="drinks">
+            <div class="card-image-wrap">
+              <img src="assets/images/drink16.jpg" alt="Berry Smoothie" loading="lazy" />
+              <div class="card-category-badge drinks-badge">
+                <i class="ph-bold ph-drop"></i> Drinks
+              </div>
+            </div>
+            <div class="card-body">
+              <h3 class="card-title">Mixed Berry Smoothie</h3>
+              <p class="card-desc">A thick, berry-packed smoothie loaded with flavor. Pairs perfectly with our fresh brownies.</p>
+            </div>
+          </article>
+
+          <article class="product-card reveal" data-category="food">
+            <div class="card-image-wrap">
+              <img src="assets/images/drink2.jpg" alt="Veggie Pizza" loading="lazy" />
+              <div class="card-category-badge food-badge">
+                <i class="ph-bold ph-fork-knife"></i> Food
+              </div>
+            </div>
+            <div class="card-body">
+              <h3 class="card-title">Veggie Pizza</h3>
+              <p class="card-desc">Crispy thin-crust pizza loaded with fresh vegetables, melted cheese, and tangy tomato sauce.</p>
+            </div>
+          </article>
+
+          <article class="product-card reveal" data-category="food">
+            <div class="card-image-wrap">
+              <img src="assets/images/drink5.jpg" alt="Mix Special Pizza" loading="lazy" />
+              <div class="card-category-badge food-badge">
+                <i class="ph-bold ph-fork-knife"></i> Food
+              </div>
+            </div>
+            <div class="card-body">
+              <h3 class="card-title">Mix Special Pizza</h3>
+              <p class="card-desc">Signature pizza topped with premium cold cuts, fresh vegetables, and a generous blanket of cheese.</p>
+            </div>
+          </article>
+
+          <article class="product-card reveal" data-category="desserts">
+            <div class="card-image-wrap">
+              <img src="assets/images/drink4.jpg" alt="Classic Waffle" loading="lazy" />
+              <div class="card-category-badge desserts-badge">
+                <i class="ph-bold ph-cake"></i> Desserts
+              </div>
+            </div>
+            <div class="card-body">
+              <h3 class="card-title">Classic Waffle</h3>
+              <p class="card-desc">Golden, crispy-outside waffle drizzled with caramel and chocolate. Best enjoyed with a hot Mix drink.</p>
+            </div>
+          </article>
+
+          <article class="product-card reveal" data-category="desserts">
+            <div class="card-image-wrap">
+              <img src="assets/images/drink6.jpg" alt="Loaded Chocolate Waffle" loading="lazy" />
+              <div class="card-category-badge desserts-badge">
+                <i class="ph-bold ph-cake"></i> Desserts
+              </div>
+            </div>
+            <div class="card-body">
+              <h3 class="card-title">Loaded Chocolate Waffle</h3>
+              <p class="card-desc">Thick waffle smothered in dark chocolate, white drizzle, toasted nuts, and corn flakes. Live the moment.</p>
+            </div>
+          </article>
+
+          <article class="product-card reveal" data-category="desserts">
+            <div class="card-image-wrap">
+              <img src="assets/images/drink8.jpg" alt="Banana Pancake Stack" loading="lazy" />
+              <div class="card-category-badge desserts-badge">
+                <i class="ph-bold ph-cake"></i> Desserts
+              </div>
+            </div>
+            <div class="card-body">
+              <h3 class="card-title">Banana Pancake Stack</h3>
+              <p class="card-desc">Fluffy pancakes layered with banana slices and a generous chocolate drizzle. Ultimate comfort dessert.</p>
+            </div>
+          </article>
+
+          <article class="product-card reveal" data-category="desserts">
+            <div class="card-image-wrap">
+              <img src="assets/images/drink9.jpg" alt="Matcha and Ice Cream Combo" loading="lazy" />
+              <div class="card-category-badge desserts-badge">
+                <i class="ph-bold ph-ice-cream"></i> Desserts
+              </div>
+            </div>
+            <div class="card-body">
+              <h3 class="card-title">Matcha &amp; Ice Cream Combo</h3>
+              <p class="card-desc">Matcha frappe paired with rich chocolate ice cream in a waffle cone. The perfect sweet-and-earthy duo.</p>
+            </div>
+          </article>
+
+          <article class="product-card reveal" data-category="desserts">
+            <div class="card-image-wrap">
+              <img src="assets/images/drink17.jpg" alt="Crepe Royale" loading="lazy" />
+              <div class="card-category-badge desserts-badge">
+                <i class="ph-bold ph-cake"></i> Desserts
+              </div>
+            </div>
+            <div class="card-body">
+              <h3 class="card-title">Crepe Royale</h3>
+              <p class="card-desc">Delicate crepe filled with caramel, chocolate, and fresh strawberries. A dessert worthy of the name.</p>
+            </div>
+          </article>
+
+          <article class="product-card reveal" data-category="desserts">
+            <div class="card-image-wrap">
+              <img src="assets/images/drink18.jpg" alt="Signature Crepe Platter" loading="lazy" />
+              <div class="card-category-badge desserts-badge">
+                <i class="ph-bold ph-cake"></i> Desserts
+              </div>
+            </div>
+            <div class="card-body">
+              <h3 class="card-title">Signature Crepe Platter</h3>
+              <p class="card-desc">Our showstopper — a full crepe platter dressed with kiwi, strawberries, and cream. Equal parts art and appetite.</p>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact" id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-label reveal">
+            <i class="ph-bold ph-map-pin"></i>
+            Find Us
+          </span>
+          <h2 class="section-title reveal" id="contact-title">
+            Two Locations,<br />
+            <span class="text-accent">One Great Experience</span>
+          </h2>
+          <p class="section-subtitle reveal">
+            Visit us in the heart of Damascus — always ready to serve your next favorite drink.
+          </p>
+        </div>
+
+        <div class="contact-cards">
+          <div class="contact-card reveal">
+            <div class="contact-card-icon">
+              <i class="ph-bold ph-storefront"></i>
+            </div>
+            <div class="contact-card-content">
+              <span class="contact-branch-label">Branch 01</span>
+              <h3 class="contact-branch-name">Al-Shaalan</h3>
+              <p class="contact-branch-area">
+                <i class="ph-bold ph-map-pin"></i>
+                Damascus · Al-Shaalan Street
+              </p>
+              <a href="tel:+963956611044" class="contact-phone" aria-label="Call Al-Shaalan branch">
+                <i class="ph-bold ph-phone"></i>
+                0956 611 044
+              </a>
+              <div class="contact-hours">
+                <i class="ph-bold ph-clock"></i>
+                <span>Open daily — Morning till Late</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-divider" aria-hidden="true">
+            <div class="divider-line"></div>
+            <div class="divider-icon">
+              <i class="ph-bold ph-map-trifold"></i>
+            </div>
+            <div class="divider-line"></div>
+          </div>
+
+          <div class="contact-card reveal">
+            <div class="contact-card-icon">
+              <i class="ph-bold ph-storefront"></i>
+            </div>
+            <div class="contact-card-content">
+              <span class="contact-branch-label">Branch 02</span>
+              <h3 class="contact-branch-name">Al-Mazzah</h3>
+              <p class="contact-branch-area">
+                <i class="ph-bold ph-map-pin"></i>
+                Damascus · Al-Mazzah Street
+              </p>
+              <a href="tel:+963951611044" class="contact-phone" aria-label="Call Al-Mazzah branch">
+                <i class="ph-bold ph-phone"></i>
+                0951 611 044
+              </a>
+              <div class="contact-hours">
+                <i class="ph-bold ph-clock"></i>
+                <span>Open daily — Morning till Late</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-social reveal">
+          <p>Follow our journey</p>
+          <a
+            href="https://www.instagram.com/mix_coffee_shop?igsh=Nm52ajl1a21rZGVz"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="social-instagram-btn"
+            aria-label="Follow Cafe Mix on Instagram"
+          >
+            <i class="ph-bold ph-instagram-logo"></i>
+            @mix_coffee_shop
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <a href="#home" class="footer-logo" aria-label="Cafe Mix">
+            <span class="logo-mix">MIX</span>
+            <span class="logo-sub">CoffeeSHOP</span>
+          </a>
+          <p class="footer-tagline">Good Coffee. Good Mood. Perfect Mix.</p>
+          <div class="footer-location">
+            <i class="ph-bold ph-map-pin"></i>
+            <span>Syria, Damascus</span>
+          </div>
+        </div>
+        <nav class="footer-nav" aria-label="Footer navigation">
+          <h4 class="footer-nav-title">Quick Links</h4>
+          <ul role="list">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#products">Menu</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+        <div class="footer-contact">
+          <h4 class="footer-nav-title">Contact</h4>
+          <ul role="list">
+            <li>
+              <i class="ph-bold ph-storefront"></i>
+              <span>Al-Shaalan: <a href="tel:+963956611044">0956 611 044</a></span>
+            </li>
+            <li>
+              <i class="ph-bold ph-storefront"></i>
+              <span>Al-Mazzah: <a href="tel:+963951611044">0951 611 044</a></span>
+            </li>
+            <li>
+              <i class="ph-bold ph-instagram-logo"></i>
+              <a href="https://www.instagram.com/mix_coffee_shop?igsh=Nm52ajl1a21rZGVz" target="_blank" rel="noopener noreferrer">@mix_coffee_shop</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="footer-copyright">
+          &copy; <span id="currentYear"></span> Cafe Mix CoffeeSHOP. All rights reserved.
+        </p>
+        <p class="footer-credit">
+          <i class="ph-bold ph-heart" aria-hidden="true"></i>
+          Crafted with passion in Damascus
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <i class="ph-bold ph-arrow-up"></i>
+  </button>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
